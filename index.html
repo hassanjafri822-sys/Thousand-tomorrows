@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d1b">
+
+    <title>A Thousand Tomorrows</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&family=Italianno&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sky-glow"></div>
+    <div class="grain"></div>
+    <div id="starfield" class="starfield"></div>
+
+
+    <!-- OPENING SCENE -->
+
+    <section id="intro" class="intro">
+
+        <div class="intro-orbit orbit-one"></div>
+        <div class="intro-orbit orbit-two"></div>
+
+        <div class="intro-content">
+
+            <span class="intro-kicker">
+                A PLACE WHERE WE CAN REMEMBER US
+            </span>
+
+            <div class="intro-star">✧</div>
+
+            <p class="intro-line">
+                Somewhere, between all of our busy lives..
+            </p>
+
+            <h1>
+                A Thousand<br>
+                <em>Tomorrows</em>
+            </h1>
+
+            <p class="intro-subtitle">
+                For all the days we've lived,<br>
+                and all the ones waiting for us.
+            </p>
+
+            <button id="enterButton" class="enter-button">
+                ENTER THE COUNTDOWN...
+            </button>
+
+        </div>
+
+        <div class="intro-foot">
+            EST. 20 DECEMBER 2025
+            <span>✦</span>
+            STILL UNFOLDING
+        </div>
+
+    </section>
+
+
+
+    <!-- MAIN UNIVERSE -->
+
+    <main id="universe" class="universe is-hidden">
+
+        <nav class="topbar">
+
+            <a class="wordmark" href="#" id="homeLink">
+                A ✦ H
+            </a>
+
+            <span class="topbar-note">
+                OUR TIME CAPSULE
+            </span>
+
+            <span class="topbar-date" id="todayLabel"></span>
+
+        </nav>
+
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome">
+
+            <div class="welcome-copy">
+
+                <p class="eyebrow reveal">
+                    A STORY WRITTEN IN LITTLE MOMENTS
+                </p>
+
+                <h2 class="reveal">
+                    Not just dates.<br>
+                    <em>Our constellations.</em>
+                </h2>
+
+                <p class="welcome-text reveal">
+                    Some days become memories.
+                    Some memories become home.<br>
+                    This is a little place for ours.
+                </p>
+
+            </div>
+
+
+            <div class="moon-scene">
+
+                <div class="moon-halo"></div>
+                <div class="moon"></div>
+
+                <div class="moon-caption">
+                    under the same sky
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- TIME TOGETHER -->
+
+        <section class="journey-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    THE THREAD THAT CONNECTS IT ALL
+                </span>
+
+                <span class="heading-rule"></span>
+
+                <span class="tiny-star">✦</span>
+
+            </div>
+
+
+            <div class="journey-counter">
+
+                <div class="counter-intro">
+                    We've been writing<br>
+                    our little story for
+                </div>
+
+                <div class="counter-number">
+
+                    <strong id="monthsTogether">00</strong>
+
+                    <span>months</span>
+
+                </div>
+
+                <div class="counter-separator">
+                    and
+                </div>
+
+                <div class="counter-number">
+
+                    <strong id="daysTogether">00</strong>
+
+                    <span>days</span>
+
+                </div>
+
+                <div class="counter-tail">
+                    and counting, always.
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- IMPORTANT DATES -->
+
+        <section class="destinations">
+
+            <div class="destinations-heading">
+
+                <p class="eyebrow">
+                    THE MOST IMPORTANT ONES
+                </p>
+
+                <h2>
+                    Little moments,
+                    <em>kept forever.</em>
+                </h2>
+
+                <p>
+                    Choose a constellation.
+                    There's a little world waiting inside.
+                </p>
+
+            </div>
+
+
+
+            <div class="constellation-grid">
+
+
+                <!-- FIRST MESSAGE -->
+
+                <button class="destination-card"
+                    data-room="first-message">
+
+                    <span class="destination-index">
+                        01 / THE BEGINNING
+                    </span>
+
+                    <span class="destination-symbol symbol-moon">
+                        ☾
+                    </span>
+
+                    <span class="destination-date">
+                        20 <i>DEC</i>
+                    </span>
+
+                    <span class="destination-title">
+                        Where it began
+                    </span>
+
+                    <span class="destination-desc">
+                        THE CHEMISTRY PRACTICAL...
+                    </span>
+
+                    <span class="destination-countdown"
+                        id="messageCountdown">
+                        —
+                    </span>
+
+                    <span class="destination-open">
+                        OPEN THIS MEMORY <b>↗</b>
+                    </span>
+
+                </button>
+
+
+
+                <!-- ANNIVERSARY -->
+
+                <button class="destination-card featured"
+                    data-room="anniversary">
+
+                    <span class="destination-index">
+                        02 / THE CONFESSION
+                    </span>
+
+                    <span class="destination-symbol symbol-star">
+                        ✧
+                    </span>
+
+                    <span class="destination-date">
+                        31 <i>JUL</i>
+                    </span>
+
+                    <span class="destination-title">
+                        The day we became us
+                    </span>
+
+                    <span class="destination-desc">
+                        A date that quietly became ours.
+                    </span>
+
+                    <span class="destination-countdown"
+                        id="anniversaryCountdown">
+                        —
+                    </span>
+
+                    <span class="destination-open">
+                        OPEN THIS MEMORY <b>↗</b>
+                    </span>
+
+                </button>
+
+
+
+                <!-- BIRTHDAY -->
+
+                <button class="destination-card"
+                    data-room="birthday">
+
+                    <span class="destination-index">
+                        03 / MY PRINCESS DAY
+                    </span>
+
+                    <span class="destination-symbol symbol-heart">
+                        ♡
+                    </span>
+
+                    <span class="destination-date">
+                        15 <i>JAN</i>
+                    </span>
+
+                    <span class="destination-title">
+                        Your day
+                    </span>
+
+                    <span class="destination-desc">
+                        A little corner dedicated to you.
+                    </span>
+
+                    <span class="destination-countdown"
+                        id="birthdayCountdown">
+                        —
+                    </span>
+
+                    <span class="destination-open">
+                        OPEN THIS MEMORY <b>↗</b>
+                    </span>
+
+                </button>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="site-footer">
+
+            <span>
+                MADE OF MEMORIES, STARDUST & A THOUSAND TOMORROWS
+            </span>
+
+            <span class="footer-sparkle">✧</span>
+
+        </footer>
+
+    </main>
+
+
+
+    <!-- MEMORY ROOM -->
+
+    <section id="memoryRoom" class="memory-room">
+
+        <div class="room-sky"></div>
+
+        <button id="backButton" class="back-button">
+            <span>←</span>
+            BACK TO OUR UNIVERSE
+        </button>
+
+
+        <div class="book-wrap">
+
+            <div class="book-topline">
+
+                <span>OUR PRIVATE LITTLE ARCHIVE</span>
+
+                <span id="roomNumber">NO. 01</span>
+
+            </div>
+
+
+
+            <!-- ROOM HEADER -->
+
+            <header class="room-header">
+
+                <div class="room-ornament">
+                    ✧　☾　✧
+                </div>
+
+                <p class="eyebrow" id="roomLabel">
+                    A PAGE FROM OUR STORY
+                </p>
+
+                <h1 id="roomTitle">
+                    Where it began
+                </h1>
+
+                <p id="roomDescription"
+                    class="room-description">
+                </p>
+
+                <div class="ornament-line">
+                    <span>✦</span>
+                </div>
+
+            </header>
+
+
+
+            <!-- LETTER -->
+
+            <section class="letter-section">
+
+                <div class="letter-heading-row">
+                    <div class="section-stamp">
+                         A LETTER, PRESERVED
+                    </div>
+
+                <button id="openMailbox" class="mailbox-button">
+                <span class="mailbox-icon">✉</span>
+               <span>OUR MAILBOX</span>
+                <span id="mailboxCount" class="mailbox-count">0</span>
+                 </button>
+                </div>
+
+
+                <div class="letter-paper">
+
+                    <div class="paper-corner corner-tl">
+                        ❧
+                    </div>
+
+                    <div class="paper-corner corner-br">
+                        ❧
+                    </div>
+
+                    <p class="paper-date" id="letterDate">
+                        A NOTE TO KEEP
+                    </p>
+
+                    <input type="text" id="letterTitle"
+       class="letter-title-input"
+       placeholder="Give this letter a title..." maxlength="70">
+
+                    <label class="sr-only" for="letterInput">
+                        Write a letter
+                    </label>
+
+                    <textarea
+                        id="letterInput"
+                        placeholder="If I could leave a few words here, they would be..."
+                    ></textarea>
+
+
+                    <div class="paper-bottom">
+
+                        <span>
+                            with all the words I couldn't fit into a moment
+                        </span>
+
+                        <button id="saveLetter" class="ink-button">
+                            FOLD & SAVE
+                            <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <p id="letterStatus" class="status-text"></p>
+
+                </div>
+
+            </section>
+
+
+            <!-- MAILBOX -->
+
+<div id="mailboxOverlay" class="mailbox-overlay" aria-hidden="true">
+
+    <div class="mailbox-panel">
+
+        <button id="closeMailbox" class="mailbox-close">×</button>
+
+        <div id="mailboxListView">
+
+            <div class="mailbox-heading">
+                <span>✧ A LITTLE COLLECTION ✧</span>
+                <h2>Letters <em>from the heart.</em></h2>
+                <p>Every word deserves a place to stay.</p>
+            </div>
+
+            <div id="savedLettersList" class="saved-letters-list"></div>
+
+        </div>
+
+        <div id="mailboxReader" class="mailbox-reader is-hidden">
+
+            <button id="backToMailbox" class="mailbox-back">
+                ← BACK TO LETTERS
+            </button>
+
+            <div class="opened-letter">
+
+                <span class="opened-letter-ornament">❧</span>
+
+                <p id="openedLetterDate" class="opened-letter-date"></p>
+
+                <h2 id="openedLetterTitle"></h2>
+
+                <div class="opened-letter-line"></div>
+
+                <p id="openedLetterText" class="opened-letter-text"></p>
+
+                <button id="deleteSavedLetter" class="delete-saved-letter">
+                    REMOVE THIS LETTER ×
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+            <!-- MEMORIES -->
+
+            <section class="keepsakes-section">
+
+                <div class="content-heading">
+
+                    <span class="eyebrow">
+                        FRAGMENTS OF FOREVER
+                    </span>
+
+                    <h2>
+                        Little <em>keepsakes.</em>
+                    </h2>
+
+                    <p>
+                        Small things, safely tucked between these pages.
+                    </p>
+
+                </div>
+
+
+                <div class="memory-compose">
+
+                    <label class="sr-only" for="memoryInput">
+                        Add a memory
+                    </label>
+
+                    <textarea
+                        id="memoryInput"
+                        placeholder="A moment I don't want us to forget..."
+                    ></textarea>
+
+                    <button id="addMemory" class="ink-button">
+                        PRESS BETWEEN THE PAGES
+                        <span>＋</span>
+                    </button>
+
+                </div>
+
+
+                <div id="memoryList" class="memory-list"></div>
+
+            </section>
+
+
+
+            <!-- PHOTOGRAPHS -->
+
+            <section class="photographs-section">
+
+                <div class="content-heading">
+
+                    <span class="eyebrow">
+                        A MOMENT, HELD STILL
+                    </span>
+
+                    <h2>
+                        Collected <em>light.</em>
+                    </h2>
+
+                    <p>
+                        Photographs from the little universe we share.
+                    </p>
+
+                </div>
+
+
+                <label for="photoInput" class="photo-add">
+
+                    <span class="photo-add-icon">＋</span>
+
+                    <span>ADD A PHOTOGRAPH</span>
+
+                    <small>
+                        Choose an image from your device
+                    </small>
+
+                </label>
+
+
+                <input
+                    type="file"
+                    id="photoInput"
+                    accept="image/*"
+                    multiple
+                    hidden
+                >
+
+                <div id="photoGallery" class="photo-gallery"></div>
+
+            </section>
+
+
+
+            <div class="book-end">
+
+                <span>✧</span>
+
+                <p>AND THE STORY GOES ON...</p>
+
+                <span>✧</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PHOTO VIEWER -->
+
+    <div id="imageViewer" class="image-viewer">
+
+        <button id="closeViewer"
+            class="close-viewer"
+            aria-label="Close photograph">
+            ×
+        </button>
+
+        <img id="viewerImage" src="" alt="A saved photograph">
+
+        <p>A MOMENT, HELD STILL</p>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="countdown.js"></script>
+    <script src="memories.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
